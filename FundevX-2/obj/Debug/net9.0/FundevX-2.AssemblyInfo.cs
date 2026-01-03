@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("FundevX-2")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+14b527fa4efce6887d15bb2a22b183c2e9f8affd")]
 [assembly: System.Reflection.AssemblyProductAttribute("FundevX-2")]
 [assembly: System.Reflection.AssemblyTitleAttribute("FundevX-2")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
